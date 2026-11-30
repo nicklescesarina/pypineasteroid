@@ -28,20 +28,38 @@ void collect_triples() {
     (void)total;
 }
 
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
 extern "C" int mellow_fjord();
-extern "C" void lucid_prism();
-extern "C" void eager_crescent();
-extern "C" void still_hollow();
-extern "C" void noble_beacon();
+extern "C" void quiet_lantern();
+extern "C" void bright_kite();
+extern "C" void radiant_crescent();
+extern "C" void bright_cove();
 
 int main() {
     digit_count();
     min_of_two();
     cube_value();
     collect_triples();
-    lucid_prism();
-    eager_crescent();
-    still_hollow();
-    noble_beacon();
+    count_spaces();
+    factorial_sum();
+    quiet_lantern();
+    bright_kite();
+    radiant_crescent();
+    bright_cove();
     return mellow_fjord();
 }
