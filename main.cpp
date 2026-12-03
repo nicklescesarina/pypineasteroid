@@ -31,16 +31,31 @@ void factorial_sum() {
     (void)acc;
 }
 
+void digit_count() {
+    int n = 1234567;
+    int digits = 0;
+    while (n > 0) { digits += 1; n /= 10; }
+    (void)digits;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int mellow_fjord();
-extern "C" void frost_orbit();
-extern "C" void still_cove();
+extern "C" void ivory_hollow();
+extern "C" void ivory_compass();
 
 int main() {
     cube_value();
     collect_triples();
     count_spaces();
     factorial_sum();
-    frost_orbit();
-    still_cove();
+    digit_count();
+    min_of_two();
+    ivory_hollow();
+    ivory_compass();
     return mellow_fjord();
 }
